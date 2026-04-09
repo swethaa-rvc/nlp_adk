@@ -1,0 +1,5 @@
+google-adk==1.28.1
+psycopg2-binary==2.9.11
+python-dotenv==1.0.1
+gradio>=4.0.0
+litellm==1.80.0
